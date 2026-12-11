@@ -1,0 +1,445 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Students | SGMS</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1>SGMS</h1>
+        <h2>Student Management</h2>
+
+        <p>Administrator Panel - Manage Student Records</p>
+
+        <nav>
+            <a href="../../index.html">Home</a> |
+            <a href="admin-dashboard.html">Dashboard</a> |
+            <a href="manage-students.html">Students</a> |
+            <a href="manage-instructors.html">Instructors</a> |
+            <a href="manage-courses.html">Courses</a> |
+            <a href="system-reports.html">Reports</a> |
+            <a href="../auth/login.html">Logout</a>
+        </nav>
+
+        <hr>
+
+    </header>
+
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+        <section>
+
+            <h2>Manage Students</h2>
+
+            <p>
+                Register new students, view student records,
+                and manage their academic information.
+            </p>
+
+        </section>
+
+        <hr>
+
+
+        <!-- STUDENT STATISTICS -->
+        <section>
+
+            <h2>Student Statistics</h2>
+
+            <table border="1" cellpadding="10" cellspacing="0">
+
+                <tr>
+                    <th>Total Students</th>
+                    <th>Active Students</th>
+                    <th>Inactive Students</th>
+                    <th>Graduated Students</th>
+                </tr>
+
+                <tr>
+                    <td>500</td>
+                    <td>420</td>
+                    <td>30</td>
+                    <td>50</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+
+        <!-- REGISTER STUDENT -->
+        <section>
+
+            <h2>Register New Student</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="studentid">Student ID:</label><br>
+                        <input type="text" id="studentid"
+                               name="studentid"
+                               placeholder="Example: SGMS/2026/001"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="firstname">First Name:</label><br>
+                        <input type="text" id="firstname"
+                               name="firstname" required>
+                    </p>
+
+                    <p>
+                        <label for="middlename">Middle Name:</label><br>
+                        <input type="text" id="middlename"
+                               name="middlename" required>
+                    </p>
+
+                    <p>
+                        <label for="lastname">Last Name:</label><br>
+                        <input type="text" id="lastname"
+                               name="lastname" required>
+                    </p>
+
+                    <p>
+                        <label for="gender">Gender:</label><br>
+                        <select id="gender" name="gender" required>
+                            <option value="">-- Select Gender --</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="dob">Date of Birth:</label><br>
+                        <input type="date" id="dob"
+                               name="dob" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email Address:</label><br>
+                        <input type="email" id="email"
+                               name="email"
+                               placeholder="student@example.com"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone Number:</label><br>
+                        <input type="tel" id="phone"
+                               name="phone"
+                               placeholder="+251..."
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="address">Address:</label><br>
+                        <textarea id="address" name="address"
+                                  rows="3" cols="40"
+                                  placeholder="Enter student address"></textarea>
+                    </p>
+
+                </fieldset>
+
+
+                <fieldset>
+
+                    <legend>Academic Information</legend>
+
+                    <p>
+                        <label for="department">Department:</label><br>
+                        <select id="department" name="department" required>
+                            <option value="">-- Select Department --</option>
+                            <option value="Computer Science">Computer Science</option>
+                            <option value="Information Technology">Information Technology</option>
+                            <option value="Information Systems">Information Systems</option>
+                            <option value="Software Engineering">Software Engineering</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="program">Program:</label><br>
+                        <select id="program" name="program" required>
+                            <option value="">-- Select Program --</option>
+                            <option value="Undergraduate">Undergraduate</option>
+                            <option value="Postgraduate">Postgraduate</option>
+                            <option value="Diploma">Diploma</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="year">Year of Study:</label><br>
+                        <select id="year" name="year" required>
+                            <option value="">-- Select Year --</option>
+                            <option value="Year I">Year I</option>
+                            <option value="Year II">Year II</option>
+                            <option value="Year III">Year III</option>
+                            <option value="Year IV">Year IV</option>
+                            <option value="Year V">Year V</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="semester">Semester:</label><br>
+                        <select id="semester" name="semester" required>
+                            <option value="">-- Select Semester --</option>
+                            <option value="Semester I">Semester I</option>
+                            <option value="Semester II">Semester II</option>
+                            <option value="Summer">Summer</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="admission">Admission Date:</label><br>
+                        <input type="date" id="admission"
+                               name="admission" required>
+                    </p>
+
+                    <p>
+                        <label for="status">Student Status:</label><br>
+                        <select id="status" name="status" required>
+                            <option value="">-- Select Status --</option>
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                            <option value="Graduated">Graduated</option>
+                        </select>
+                    </p>
+
+                </fieldset>
+
+
+                <p>
+                    <button type="submit">Register Student</button>
+                    <button type="reset">Clear Form</button>
+                </p>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+
+        <!-- SEARCH STUDENT -->
+        <section>
+
+            <h2>Search Student</h2>
+
+            <form action="#" method="get">
+
+                <p>
+                    <label for="search">Search by Student ID or Name:</label><br>
+
+                    <input type="search" id="search"
+                           name="search"
+                           placeholder="Enter student ID or name">
+                </p>
+
+                <button type="submit">Search</button>
+                <button type="reset">Clear</button>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+
+        <!-- STUDENT RECORDS -->
+        <section>
+
+            <h2>Registered Student Records</h2>
+
+            <table border="1" cellpadding="10" cellspacing="0">
+
+                <thead>
+
+                    <tr>
+                        <th>No.</th>
+                        <th>Student ID</th>
+                        <th>Full Name</th>
+                        <th>Gender</th>
+                        <th>Department</th>
+                        <th>Year</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>1</td>
+                        <td>SGMS/2026/001</td>
+                        <td>Abebe Kebede</td>
+                        <td>Male</td>
+                        <td>Computer Science</td>
+                        <td>Year II</td>
+                        <td>abebe@example.com</td>
+                        <td>Active</td>
+                        <td>
+                            <a href="#student-details">View</a> |
+                            <a href="#register-student">Edit</a> |
+                            <a href="#delete-student">Delete</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>SGMS/2026/002</td>
+                        <td>Hana Mohammed</td>
+                        <td>Female</td>
+                        <td>Information Technology</td>
+                        <td>Year III</td>
+                        <td>hana@example.com</td>
+                        <td>Active</td>
+                        <td>
+                            <a href="#student-details">View</a> |
+                            <a href="#register-student">Edit</a> |
+                            <a href="#delete-student">Delete</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>SGMS/2026/003</td>
+                        <td>Mohammed Ali</td>
+                        <td>Male</td>
+                        <td>Software Engineering</td>
+                        <td>Year I</td>
+                        <td>mohammed@example.com</td>
+                        <td>Active</td>
+                        <td>
+                            <a href="#student-details">View</a> |
+                            <a href="#register-student">Edit</a> |
+                            <a href="#delete-student">Delete</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>SGMS/2026/004</td>
+                        <td>Fatima Ahmed</td>
+                        <td>Female</td>
+                        <td>Information Systems</td>
+                        <td>Year II</td>
+                        <td>fatima@example.com</td>
+                        <td>Inactive</td>
+                        <td>
+                            <a href="#student-details">View</a> |
+                            <a href="#register-student">Edit</a> |
+                            <a href="#delete-student">Delete</a>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+
+        <!-- STUDENT DETAILS -->
+        <section id="student-details">
+
+            <h2>Student Details</h2>
+
+            <p>Selected Student: Abebe Kebede</p>
+            <p>Student ID: SGMS/2026/001</p>
+            <p>Department: Computer Science</p>
+            <p>Program: Undergraduate</p>
+            <p>Year: Year II</p>
+            <p>Status: Active</p>
+
+        </section>
+
+        <hr>
+
+
+        <!-- DELETE INFORMATION -->
+        <section id="delete-student">
+
+            <h2>Student Record Management</h2>
+
+            <p>
+                Before deleting a student record, verify the
+                student information and make sure the action
+                is authorized.
+            </p>
+
+            <p>
+                Note: Delete and Edit actions are placeholders
+                in this HTML-only version.
+            </p>
+
+        </section>
+
+        <hr>
+
+
+        <!-- NAVIGATION -->
+        <section>
+
+            <h2>Navigation</h2>
+
+            <ul>
+                <li>
+                    <a href="admin-dashboard.html">
+                        Back to Admin Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="manage-instructors.html">
+                        Manage Instructors
+                    </a>
+                </li>
+
+                <li>
+                    <a href="manage-courses.html">
+                        Manage Courses
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <hr>
+
+        <p>Student Grade Management System (SGMS)</p>
+
+        <p>&copy; 2026 SGMS. All Rights Reserved.</p>
+
+        <p>Administrator Student Management Module</p>
+
+    </footer>
+
+</body>
+
+</html>

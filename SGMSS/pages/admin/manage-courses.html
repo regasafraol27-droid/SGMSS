@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Instructors | SGMS</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Grade Management System</h1>
+        <h2>Admin Panel</h2>
+
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a> |
+            <a href="manage-students.html">Students</a> |
+            <a href="manage-instructors.html">Instructors</a> |
+            <a href="manage-courses.html">Courses</a> |
+            <a href="manage-users.html">Users</a> |
+            <a href="../auth/login.html">Logout</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section>
+            <h2>Manage Instructors</h2>
+            <p>
+                Add, view, update and manage instructors
+                registered in the system.
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Add New Instructor</h2>
+
+            <form action="#" method="post">
+
+                <label for="instructorId">
+                    Instructor ID:
+                </label>
+                <input type="text" id="instructorId"
+                       name="instructorId" required>
+                <br><br>
+
+                <label for="firstName">
+                    First Name:
+                </label>
+                <input type="text" id="firstName"
+                       name="firstName" required>
+                <br><br>
+
+                <label for="lastName">
+                    Last Name:
+                </label>
+                <input type="text" id="lastName"
+                       name="lastName" required>
+                <br><br>
+
+                <label for="gender">
+                    Gender:
+                </label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                </select>
+                <br><br>
+
+                <label for="email">
+                    Email Address:
+                </label>
+                <input type="email" id="email"
+                       name="email" required>
+                <br><br>
+
+                <label for="phone">
+                    Phone Number:
+                </label>
+                <input type="tel" id="phone"
+                       name="phone" required>
+                <br><br>
+
+                <label for="department">
+                    Department:
+                </label>
+                <select id="department" name="department" required>
+                    <option value="">Select Department</option>
+                    <option value="Computer Science">
+                        Computer Science
+                    </option>
+                    <option value="Information Technology">
+                        Information Technology
+                    </option>
+                    <option value="Information Systems">
+                        Information Systems
+                    </option>
+                    <option value="Software Engineering">
+                        Software Engineering
+                    </option>
+                </select>
+                <br><br>
+
+                <label for="qualification">
+                    Qualification:
+                </label>
+                <input type="text" id="qualification"
+                       name="qualification" required>
+                <br><br>
+
+                <label for="status">
+                    Status:
+                </label>
+                <select id="status" name="status">
+                    <option value="Active">Active</option>
+                    <option value="Inactive">Inactive</option>
+                </select>
+                <br><br>
+
+                <button type="submit">Add Instructor</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Instructor Records</h2>
+
+            <table border="1" cellpadding="8">
+
+                <thead>
+                    <tr>
+                        <th>Instructor ID</th>
+                        <th>Full Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Department</th>
+                        <th>Qualification</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>INS001</td>
+                        <td>Abebe Kebede</td>
+                        <td>abebe@example.com</td>
+                        <td>0912345678</td>
+                        <td>Computer Science</td>
+                        <td>MSc</td>
+                        <td>Active</td>
+                        <td>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                            <button type="button">View</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>INS002</td>
+                        <td>Hana Mohammed</td>
+                        <td>hana@example.com</td>
+                        <td>0923456789</td>
+                        <td>Information Technology</td>
+                        <td>MSc</td>
+                        <td>Active</td>
+                        <td>
+                            <button type="button">Edit</button>
+                            <button type="button">Delete</button>
+                            <button type="button">View</button>
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Instructor Management Information</h2>
+
+            <ul>
+                <li>Register new instructors.</li>
+                <li>View instructor information.</li>
+                <li>Update instructor details.</li>
+                <li>Manage instructor accounts.</li>
+                <li>Assign instructors to courses.</li>
+                <li>Activate or deactivate instructors.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>
+            &copy; 2026 Student Grade Management System.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>

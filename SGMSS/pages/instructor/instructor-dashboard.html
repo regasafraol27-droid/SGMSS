@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Instructor Dashboard | SGMS</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1>Student Grade Management System</h1>
+
+        <h2>Instructor Portal</h2>
+
+        <p>Welcome, Instructor!</p>
+
+        <nav>
+            <a href="instructor-dashboard.html">Dashboard</a> |
+            <a href="enter-grades.html">Enter Grades</a> |
+            <a href="grade-record.html">Grade Records</a> |
+            <a href="../auth/login.html">Logout</a>
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- INSTRUCTOR PROFILE -->
+        <section>
+
+            <h2>Instructor Profile</h2>
+
+            <table border="1" cellpadding="8">
+
+                <tr>
+                    <th>Instructor ID</th>
+                    <td>INS001</td>
+                </tr>
+
+                <tr>
+                    <th>Full Name</th>
+                    <td>Abebe Kebede</td>
+                </tr>
+
+                <tr>
+                    <th>Department</th>
+                    <td>Computer Science</td>
+                </tr>
+
+                <tr>
+                    <th>Email Address</th>
+                    <td>abebe@example.com</td>
+                </tr>
+
+                <tr>
+                    <th>Academic Year</th>
+                    <td>2026/2027</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <!-- DASHBOARD STATISTICS -->
+        <section>
+
+            <h2>Academic Overview</h2>
+
+            <table border="1" cellpadding="10">
+
+                <tr>
+                    <th>Assigned Courses</th>
+                    <th>Total Students</th>
+                    <th>Grades Submitted</th>
+                    <th>Pending Grades</th>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>120</td>
+                    <td>85</td>
+                    <td>35</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <!-- ASSIGNED COURSES -->
+        <section>
+
+            <h2>My Assigned Courses</h2>
+
+            <table border="1" cellpadding="8">
+
+                <thead>
+
+                    <tr>
+                        <th>Course Code</th>
+                        <th>Course Name</th>
+                        <th>Credit Hours</th>
+                        <th>Semester</th>
+                        <th>Students</th>
+                        <th>Action</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>CS101</td>
+                        <td>Introduction to Programming</td>
+                        <td>3</td>
+                        <td>Semester I</td>
+                        <td>35</td>
+                        <td>
+                            <a href="enter-grades.html">
+                                Enter Grades
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>CS201</td>
+                        <td>Data Structures</td>
+                        <td>3</td>
+                        <td>Semester I</td>
+                        <td>30</td>
+                        <td>
+                            <a href="enter-grades.html">
+                                Enter Grades
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>CS301</td>
+                        <td>Database Management</td>
+                        <td>3</td>
+                        <td>Semester II</td>
+                        <td>25</td>
+                        <td>
+                            <a href="enter-grades.html">
+                                Enter Grades
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>CS401</td>
+                        <td>Software Engineering</td>
+                        <td>4</td>
+                        <td>Semester II</td>
+                        <td>30</td>
+                        <td>
+                            <a href="enter-grades.html">
+                                Enter Grades
+                            </a>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <!-- QUICK ACTIONS -->
+        <section>
+
+            <h2>Quick Actions</h2>
+
+            <ul>
+
+                <li>
+                    <a href="enter-grades.html">
+                        Enter Student Grades
+                    </a>
+                </li>
+
+                <li>
+                    <a href="grade-record.html">
+                        View Grade Records
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../auth/login.html">
+                        Logout from System
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+        <hr>
+
+        <!-- INSTRUCTOR RESPONSIBILITIES -->
+        <section>
+
+            <h2>Instructor Responsibilities</h2>
+
+            <ol>
+
+                <li>Manage assigned academic courses.</li>
+
+                <li>View registered students.</li>
+
+                <li>Enter student assessment marks.</li>
+
+                <li>Calculate total student scores.</li>
+
+                <li>Assign letter grades.</li>
+
+                <li>Review academic performance.</li>
+
+                <li>Submit final grades.</li>
+
+            </ol>
+
+        </section>
+
+        <hr>
+
+        <!-- ANNOUNCEMENTS -->
+        <section>
+
+            <h2>Academic Announcements</h2>
+
+            <article>
+
+                <h3>Grade Submission</h3>
+
+                <p>
+                    Instructors should complete student grade
+                    entry before the official grade submission deadline.
+                </p>
+
+            </article>
+
+            <article>
+
+                <h3>Academic Records</h3>
+
+                <p>
+                    Always verify student marks before submitting
+                    final academic results.
+                </p>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 Student Grade Management System.
+            All Rights Reserved.
+        </p>
+
+        <p>Instructor Academic Portal</p>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Users | SGMS</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Student Grade Management System</h1>
+        <h2>Administrator Panel</h2>
+
+        <nav>
+            <a href="admin-dashboard.html">Dashboard</a> |
+            <a href="manage-students.html">Students</a> |
+            <a href="manage-instructors.html">Instructors</a> |
+            <a href="manage-courses.html">Courses</a> |
+            <a href="manage-users.html">Users</a> |
+            <a href="../auth/login.html">Logout</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+        <section>
+            <h2>User Account Management</h2>
+
+            <p>
+                Manage user accounts, assign system roles,
+                monitor account status and maintain system security.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- USER STATISTICS -->
+        <section>
+            <h2>User Statistics</h2>
+
+            <table border="1" cellpadding="10">
+
+                <tr>
+                    <th>Total Users</th>
+                    <th>Administrators</th>
+                    <th>Instructors</th>
+                    <th>Students</th>
+                    <th>Inactive Accounts</th>
+                </tr>
+
+                <tr>
+                    <td>250</td>
+                    <td>5</td>
+                    <td>35</td>
+                    <td>200</td>
+                    <td>10</td>
+                </tr>
+
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- CREATE USER -->
+        <section>
+
+            <h2>Create New User Account</h2>
+
+            <form action="#" method="post">
+
+                <label for="userId">User ID:</label>
+                <input
+                    type="text"
+                    id="userId"
+                    name="userId"
+                    placeholder="Enter user ID"
+                    required>
+                <br><br>
+
+                <label for="fullName">Full Name:</label>
+                <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="Enter full name"
+                    required>
+                <br><br>
+
+                <label for="username">Username:</label>
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="Create username"
+                    required>
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@gmail.com"
+                    required>
+                <br><br>
+
+                <label for="password">Password:</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    minlength="8"
+                    placeholder="Create password"
+                    required>
+                <br><br>
+
+                <label for="confirmPassword">
+                    Confirm Password:
+                </label>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    name="confirmPassword"
+                    minlength="8"
+                    placeholder="Confirm password"
+                    required>
+                <br><br>
+
+                <label for="role">User Role:</label>
+
+                <select id="role" name="role" required>
+                    <option value="">Select Role</option>
+                    <option value="Administrator">
+                        Administrator
+                    </option>
+                    <option value="Instructor">
+                        Instructor
+                    </option>
+                    <option value="Student">
+                        Student
+                    </option>
+                </select>
+
+                <br><br>
+
+                <label for="status">Account Status:</label>
+
+                <select id="status" name="status">
+                    <option value="Active">Active</option>
+                    <option value="Inactive">Inactive</option>
+                    <option value="Suspended">Suspended</option>
+                </select>
+
+                <br><br>
+
+                <button type="submit">Create Account</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <!-- USER RECORDS -->
+        <section>
+
+            <h2>Registered User Accounts</h2>
+
+            <label for="searchUser">Search User:</label>
+
+            <input
+                type="search"
+                id="searchUser"
+                name="searchUser"
+                placeholder="Search username or email">
+
+            <button type="button">Search</button>
+
+            <br><br>
+
+            <label for="filterRole">Filter By Role:</label>
+
+            <select id="filterRole" name="filterRole">
+                <option value="">All Roles</option>
+                <option value="Administrator">Administrator</option>
+                <option value="Instructor">Instructor</option>
+                <option value="Student">Student</option>
+            </select>
+
+            <br><br>
+
+            <table border="1" cellpadding="8">
+
+                <thead>
+                    <tr>
+                        <th>User ID</th>
+                        <th>Full Name</th>
+                        <th>Username</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>USR001</td>
+                        <td>Abebe Kebede</td>
+                        <td>abebe01</td>
+                        <td>abebe@example.com</td>
+                        <td>Administrator</td>
+                        <td>Active</td>
+                        <td>
+                            <button type="button">View</button>
+                            <button type="button">Edit</button>
+                            <button type="button">Deactivate</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>USR002</td>
+                        <td>Hana Mohammed</td>
+                        <td>hana02</td>
+                        <td>hana@example.com</td>
+                        <td>Instructor</td>
+                        <td>Active</td>
+                        <td>
+                            <button type="button">View</button>
+                            <button type="button">Edit</button>
+                            <button type="button">Deactivate</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>USR003</td>
+                        <td>Mohammed Ali</td>
+                        <td>mohammed03</td>
+                        <td>mohammed@example.com</td>
+                        <td>Student</td>
+                        <td>Active</td>
+                        <td>
+                            <button type="button">View</button>
+                            <button type="button">Edit</button>
+                            <button type="button">Deactivate</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>USR004</td>
+                        <td>Fatuma Ahmed</td>
+                        <td>fatuma04</td>
+                        <td>fatuma@example.com</td>
+                        <td>Student</td>
+                        <td>Inactive</td>
+                        <td>
+                            <button type="button">View</button>
+                            <button type="button">Edit</button>
+                            <button type="button">Activate</button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <!-- SECURITY INFORMATION -->
+        <section>
+
+            <h2>Account Security Guidelines</h2>
+
+            <ul>
+                <li>Every user must have a unique username.</li>
+                <li>Every user must have a valid email address.</li>
+                <li>Passwords should contain at least eight characters.</li>
+                <li>Users should not share their passwords.</li>
+                <li>Only administrators can manage user roles.</li>
+                <li>Inactive accounts should not access the system.</li>
+                <li>Suspicious accounts should be reviewed.</li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            &copy; 2026 Student Grade Management System.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>

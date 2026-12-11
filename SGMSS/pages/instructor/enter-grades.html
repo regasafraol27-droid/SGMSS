@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Enter Grades | SGMS</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1>Student Grade Management System</h1>
+
+        <h2>Instructor Grade Management</h2>
+
+        <nav>
+            <a href="instructor-dashboard.html">Dashboard</a> |
+            <a href="enter-grades.html">Enter Grades</a> |
+            <a href="grade-record.html">Grade Records</a> |
+            <a href="../auth/login.html">Logout</a>
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+        <section>
+
+            <h2>Student Grade Entry</h2>
+
+            <p>
+                Enter student assessment marks and academic
+                examination results accurately.
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- COURSE INFORMATION -->
+        <section>
+
+            <h2>Course Information</h2>
+
+            <form action="#" method="post">
+
+                <label for="courseCode">
+                    Select Course:
+                </label>
+
+                <select id="courseCode" name="courseCode" required>
+
+                    <option value="">
+                        Select Course
+                    </option>
+
+                    <option value="CS101">
+                        CS101 - Introduction to Programming
+                    </option>
+
+                    <option value="CS201">
+                        CS201 - Data Structures
+                    </option>
+
+                    <option value="CS301">
+                        CS301 - Database Management
+                    </option>
+
+                    <option value="CS401">
+                        CS401 - Software Engineering
+                    </option>
+
+                </select>
+
+                <br><br>
+
+                <label for="academicYear">
+                    Academic Year:
+                </label>
+
+                <input
+                    type="text"
+                    id="academicYear"
+                    name="academicYear"
+                    value="2026/2027"
+                    required>
+
+                <br><br>
+
+                <label for="semester">
+                    Semester:
+                </label>
+
+                <select id="semester" name="semester" required>
+
+                    <option value="">Select Semester</option>
+                    <option value="Semester I">Semester I</option>
+                    <option value="Semester II">Semester II</option>
+                    <option value="Summer">Summer</option>
+
+                </select>
+
+                <br><br>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <!-- STUDENT INFORMATION -->
+        <section>
+
+            <h2>Student Information</h2>
+
+            <form action="#" method="post">
+
+                <label for="studentId">
+                    Student ID:
+                </label>
+
+                <input
+                    type="text"
+                    id="studentId"
+                    name="studentId"
+                    placeholder="Example: SGS001"
+                    required>
+
+                <br><br>
+
+                <label for="studentName">
+                    Student Full Name:
+                </label>
+
+                <input
+                    type="text"
+                    id="studentName"
+                    name="studentName"
+                    placeholder="Enter student name"
+                    required>
+
+                <br><br>
+
+                <label for="department">
+                    Department:
+                </label>
+
+                <select id="department" name="department" required>
+
+                    <option value="">Select Department</option>
+
+                    <option value="Computer Science">
+                        Computer Science
+                    </option>
+
+                    <option value="Information Technology">
+                        Information Technology
+                    </option>
+
+                    <option value="Information Systems">
+                        Information Systems
+                    </option>
+
+                    <option value="Software Engineering">
+                        Software Engineering
+                    </option>
+
+                </select>
+
+                <br><br>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <!-- ASSESSMENT MARKS -->
+        <section>
+
+            <h2>Assessment Marks Entry</h2>
+
+            <p>
+                Enter marks according to the assessment
+                distribution established for the selected course.
+            </p>
+
+            <form action="#" method="post">
+
+                <table border="1" cellpadding="10">
+
+                    <thead>
+
+                        <tr>
+                            <th>Assessment Type</th>
+                            <th>Maximum Mark</th>
+                            <th>Obtained Mark</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Assignment</td>
+                            <td>10</td>
+                            <td>
+                                <input
+                                    type="number"
+                                    name="assignment"
+                                    min="0"
+                                    max="10"
+                                    step="0.01"
+                                    required>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Quiz</td>
+                            <td>10</td>
+                            <td>
+                                <input
+                                    type="number"
+                                    name="quiz"
+                                    min="0"
+                                    max="10"
+                                    step="0.01"
+                                    required>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Midterm Examination</td>
+                            <td>30</td>
+                            <td>
+                                <input
+                                    type="number"
+                                    name="midterm"
+                                    min="0"
+                                    max="30"
+                                    step="0.01"
+                                    required>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Final Examination</td>
+                            <td>50</td>
+                            <td>
+                                <input
+                                    type="number"
+                                    name="finalExam"
+                                    min="0"
+                                    max="50"
+                                    step="0.01"
+                                    required>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th>Total</th>
+                            <th>100</th>
+                            <td>Calculated later</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+                <br>
+
+                <label for="remarks">
+                    Instructor Remarks:
+                </label>
+
+                <br>
+
+                <textarea
+                    id="remarks"
+                    name="remarks"
+                    rows="4"
+                    cols="40"
+                    placeholder="Enter additional comments">
+                </textarea>
+
+                <br><br>
+
+                <button type="submit">
+                    Submit Grades
+                </button>
+
+                <button type="reset">
+                    Clear Form
+                </button>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <!-- GRADING SCALE -->
+        <section>
+
+            <h2>Grading Scale</h2>
+
+            <table border="1" cellpadding="10">
+
+                <thead>
+
+                    <tr>
+                        <th>Percentage</th>
+                        <th>Letter Grade</th>
+                        <th>Grade Point</th>
+                        <th>Remark</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>90 - 100</td>
+                        <td>A+</td>
+                        <td>4.0</td>
+                        <td>Excellent</td>
+                    </tr>
+
+                    <tr>
+                        <td>85 - 89</td>
+                        <td>A</td>
+                        <td>4.0</td>
+                        <td>Excellent</td>
+                    </tr>
+
+                    <tr>
+                        <td>80 - 84</td>
+                        <td>A-</td>
+                        <td>3.75</td>
+                        <td>Very Good</td>
+                    </tr>
+
+                    <tr>
+                        <td>75 - 79</td>
+                        <td>B+</td>
+                        <td>3.5</td>
+                        <td>Very Good</td>
+                    </tr>
+
+                    <tr>
+                        <td>70 - 74</td>
+                        <td>B</td>
+                        <td>3.0</td>
+                        <td>Good</td>
+                    </tr>
+
+                    <tr>
+                        <td>65 - 69</td>
+                        <td>B-</td>
+                        <td>2.75</td>
+                        <td>Good</td>
+                    </tr>
+
+                    <tr>
+                        <td>60 - 64</td>
+                        <td>C+</td>
+                        <td>2.5</td>
+                        <td>Satisfactory</td>
+                    </tr>
+
+                    <tr>
+                        <td>50 - 59</td>
+                        <td>C</td>
+                        <td>2.0</td>
+                        <td>Pass</td>
+                    </tr>
+
+                    <tr>
+                        <td>Below 50</td>
+                        <td>F</td>
+                        <td>0.0</td>
+                        <td>Fail</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <p>
+                Note: This is an illustrative grading scale.
+                Confirm the official grading policy of your university
+                before using it for actual academic records.
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- NAVIGATION -->
+        <section>
+
+            <h2>Grade Management Navigation</h2>
+
+            <ul>
+
+                <li>
+                    <a href="instructor-dashboard.html">
+                        Back to Instructor Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="grade-record.html">
+                        View Grade Records
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 Student Grade Management System.
+            All Rights Reserved.
+        </p>
+
+        <p>Instructor Academic Portal</p>
+
+    </footer>
+
+</body>
+
+</html>

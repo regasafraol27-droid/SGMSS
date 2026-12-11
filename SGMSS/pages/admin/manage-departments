@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Departments | SGMS</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1>SGMS</h1>
+        <h2>Department Management</h2>
+
+        <p>Administrator Panel - Manage Academic Departments</p>
+
+        <nav>
+            <a href="../../index.html">Home</a> |
+            <a href="admin-dashboard.html">Dashboard</a> |
+            <a href="manage-students.html">Students</a> |
+            <a href="manage-instructors.html">Instructors</a> |
+            <a href="manage-courses.html">Courses</a> |
+            <a href="manage-departments.html">Departments</a> |
+            <a href="../auth/login.html">Logout</a>
+        </nav>
+
+        <hr>
+
+    </header>
+
+
+    <main>
+
+        <!-- INTRODUCTION -->
+        <section>
+
+            <h2>Manage Academic Departments</h2>
+
+            <p>
+                This module allows administrators to create,
+                view, and manage academic departments.
+            </p>
+
+        </section>
+
+        <hr>
+
+
+        <!-- DEPARTMENT STATISTICS -->
+        <section>
+
+            <h2>Department Overview</h2>
+
+            <table border="1" cellpadding="10" cellspacing="0">
+
+                <tr>
+                    <th>Total Departments</th>
+                    <th>Active Departments</th>
+                    <th>Inactive Departments</th>
+                    <th>Total Students</th>
+                </tr>
+
+                <tr>
+                    <td>8</td>
+                    <td>7</td>
+                    <td>1</td>
+                    <td>500</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+
+        <!-- ADD DEPARTMENT FORM -->
+        <section>
+
+            <h2>Add New Department</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Department Information</legend>
+
+                    <p>
+                        <label for="departmentid">Department ID:</label><br>
+                        <input type="text"
+                               id="departmentid"
+                               name="departmentid"
+                               placeholder="Example: DEP001"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="departmentname">Department Name:</label><br>
+                        <input type="text"
+                               id="departmentname"
+                               name="departmentname"
+                               placeholder="Enter department name"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="faculty">Faculty / College:</label><br>
+                        <input type="text"
+                               id="faculty"
+                               name="faculty"
+                               placeholder="Enter faculty or college"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="hod">Head of Department:</label><br>
+                        <input type="text"
+                               id="hod"
+                               name="hod"
+                               placeholder="Enter department head name">
+                    </p>
+
+                    <p>
+                        <label for="email">Department Email:</label><br>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="department@example.com">
+                    </p>
+
+                    <p>
+                        <label for="phone">Contact Number:</label><br>
+                        <input type="tel"
+                               id="phone"
+                               name="phone"
+                               placeholder="+251...">
+                    </p>
+
+                    <p>
+                        <label for="location">Department Location:</label><br>
+                        <input type="text"
+                               id="location"
+                               name="location"
+                               placeholder="Enter office location">
+                    </p>
+
+                    <p>
+                        <label for="description">Description:</label><br>
+                        <textarea id="description"
+                                  name="description"
+                                  rows="4"
+                                  cols="40"
+                                  placeholder="Describe the department"></textarea>
+                    </p>
+
+                    <p>
+                        <label for="status">Department Status:</label><br>
+                        <select id="status" name="status" required>
+                            <option value="">-- Select Status --</option>
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <button type="submit">Add Department</button>
+                        <button type="reset">Clear Form</button>
+                    </p>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+
+        <!-- SEARCH DEPARTMENT -->
+        <section>
+
+            <h2>Search Department</h2>
+
+            <form action="#" method="get">
+
+                <p>
+                    <label for="search">Search by Department ID or Name:</label><br>
+
+                    <input type="search"
+                           id="search"
+                           name="search"
+                           placeholder="Enter department ID or name">
+                </p>
+
+                <button type="submit">Search</button>
+                <button type="reset">Clear</button>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+
+        <!-- DEPARTMENT RECORDS -->
+        <section>
+
+            <h2>Department Records</h2>
+
+            <table border="1" cellpadding="10" cellspacing="0">
+
+                <thead>
+
+                    <tr>
+                        <th>No.</th>
+                        <th>Department ID</th>
+                        <th>Department Name</th>
+                        <th>Faculty / College</th>
+                        <th>Head of Department</th>
+                        <th>Email</th>
+                        <th>Students</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>1</td>
+                        <td>DEP001</td>
+                        <td>Computer Science</td>
+                        <td>College of Computing</td>
+                        <td>Dr. Abebe</td>
+                        <td>cs@example.com</td>
+                        <td>120</td>
+                        <td>Active</td>
+                        <td>
+                            <a href="#department-details">View</a> |
+                            <a href="#add-department">Edit</a> |
+                            <a href="#delete-department">Delete</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>DEP002</td>
+                        <td>Information Technology</td>
+                        <td>College of Computing</td>
+                        <td>Dr. Hana</td>
+                        <td>it@example.com</td>
+                        <td>100</td>
+                        <td>Active</td>
+                        <td>
+                            <a href="#department-details">View</a> |
+                            <a href="#add-department">Edit</a> |
+                            <a href="#delete-department">Delete</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>DEP003</td>
+                        <td>Information Systems</td>
+                        <td>College of Computing</td>
+                        <td>Dr. Mohammed</td>
+                        <td>is@example.com</td>
+                        <td>80</td>
+                        <td>Active</td>
+                        <td>
+                            <a href="#department-details">View</a> |
+                            <a href="#add-department">Edit</a> |
+                            <a href="#delete-department">Delete</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>DEP004</td>
+                        <td>Software Engineering</td>
+                        <td>College of Computing</td>
+                        <td>Dr. Fatima</td>
+                        <td>se@example.com</td>
+                        <td>90</td>
+                        <td>Active</td>
+                        <td>
+                            <a href="#department-details">View</a> |
+                            <a href="#add-department">Edit</a> |
+                            <a href="#delete-department">Delete</a>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+
+        <!-- DEPARTMENT DETAILS -->
+        <section id="department-details">
+
+            <h2>Department Details</h2>
+
+            <p>Department ID: DEP001</p>
+            <p>Department Name: Computer Science</p>
+            <p>Faculty: College of Computing</p>
+            <p>Head of Department: Dr. Abebe</p>
+            <p>Total Students: 120</p>
+            <p>Status: Active</p>
+
+        </section>
+
+        <hr>
+
+
+        <!-- DELETE INFORMATION -->
+        <section id="delete-department">
+
+            <h2>Department Record Management</h2>
+
+            <p>
+                Before deleting a department, verify its information
+                and check whether students, instructors, or courses
+                are associated with it.
+            </p>
+
+            <p>
+                Note: Edit and Delete links are placeholders in
+                this HTML-only version.
+            </p>
+
+        </section>
+
+        <hr>
+
+
+        <!-- NAVIGATION -->
+        <section>
+
+            <h2>Navigation</h2>
+
+            <ul>
+                <li>
+                    <a href="admin-dashboard.html">
+                        Back to Admin Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="manage-students.html">
+                        Manage Students
+                    </a>
+                </li>
+
+                <li>
+                    <a href="manage-instructors.html">
+                        Manage Instructors
+                    </a>
+                </li>
+
+                <li>
+                    <a href="manage-courses.html">
+                        Manage Courses
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <hr>
+
+        <p>Student Grade Management System (SGMS)</p>
+
+        <p>&copy; 2026 SGMS. All Rights Reserved.</p>
+
+        <p>Administrator Department Management Module</p>
+
+    </footer>
+
+</body>
+
+</html>

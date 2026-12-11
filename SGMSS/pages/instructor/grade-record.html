@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grade Records | SGMS</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1>Student Grade Management System</h1>
+
+        <h2>Instructor Grade Records</h2>
+
+        <nav>
+            <a href="instructor-dashboard.html">Dashboard</a> |
+            <a href="enter-grades.html">Enter Grades</a> |
+            <a href="grade-record.html">Grade Records</a> |
+            <a href="../auth/login.html">Logout</a>
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- INTRODUCTION -->
+        <section>
+
+            <h2>Student Academic Grade Records</h2>
+
+            <p>
+                View and review student assessment marks,
+                total scores, letter grades and academic results.
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- STATISTICS -->
+        <section>
+
+            <h2>Grade Statistics</h2>
+
+            <table border="1" cellpadding="10">
+
+                <tr>
+                    <th>Total Students</th>
+                    <th>Passed Students</th>
+                    <th>Failed Students</th>
+                    <th>Pending Results</th>
+                </tr>
+
+                <tr>
+                    <td>120</td>
+                    <td>100</td>
+                    <td>15</td>
+                    <td>5</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <!-- FILTER SECTION -->
+        <section>
+
+            <h2>Search and Filter Grade Records</h2>
+
+            <form action="#" method="get">
+
+                <label for="studentId">
+                    Student ID:
+                </label>
+
+                <input
+                    type="search"
+                    id="studentId"
+                    name="studentId"
+                    placeholder="Enter student ID">
+
+                <br><br>
+
+                <label for="course">
+                    Course:
+                </label>
+
+                <select id="course" name="course">
+
+                    <option value="">All Courses</option>
+
+                    <option value="CS101">
+                        CS101 - Introduction to Programming
+                    </option>
+
+                    <option value="CS201">
+                        CS201 - Data Structures
+                    </option>
+
+                    <option value="CS301">
+                        CS301 - Database Management
+                    </option>
+
+                    <option value="CS401">
+                        CS401 - Software Engineering
+                    </option>
+
+                </select>
+
+                <br><br>
+
+                <label for="semester">
+                    Semester:
+                </label>
+
+                <select id="semester" name="semester">
+
+                    <option value="">All Semesters</option>
+
+                    <option value="Semester I">
+                        Semester I
+                    </option>
+
+                    <option value="Semester II">
+                        Semester II
+                    </option>
+
+                </select>
+
+                <br><br>
+
+                <label for="academicYear">
+                    Academic Year:
+                </label>
+
+                <input
+                    type="text"
+                    id="academicYear"
+                    name="academicYear"
+                    placeholder="2026/2027">
+
+                <br><br>
+
+                <label for="resultStatus">
+                    Result Status:
+                </label>
+
+                <select id="resultStatus" name="resultStatus">
+
+                    <option value="">All Results</option>
+
+                    <option value="Pass">Pass</option>
+
+                    <option value="Fail">Fail</option>
+
+                    <option value="Pending">Pending</option>
+
+                </select>
+
+                <br><br>
+
+                <button type="submit">
+                    Search Records
+                </button>
+
+                <button type="reset">
+                    Clear Filters
+                </button>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <!-- GRADE RECORD TABLE -->
+        <section>
+
+            <h2>Student Grade Records</h2>
+
+            <table border="1" cellpadding="8">
+
+                <thead>
+
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Student Name</th>
+                        <th>Course Code</th>
+                        <th>Assignment /10</th>
+                        <th>Quiz /10</th>
+                        <th>Midterm /30</th>
+                        <th>Final /50</th>
+                        <th>Total /100</th>
+                        <th>Grade</th>
+                        <th>Status</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>SGS001</td>
+                        <td>Abebe Kebede</td>
+                        <td>CS101</td>
+                        <td>9</td>
+                        <td>8</td>
+                        <td>25</td>
+                        <td>42</td>
+                        <td>84</td>
+                        <td>A-</td>
+                        <td>Pass</td>
+                    </tr>
+
+                    <tr>
+                        <td>SGS002</td>
+                        <td>Hana Mohammed</td>
+                        <td>CS101</td>
+                        <td>8</td>
+                        <td>9</td>
+                        <td>26</td>
+                        <td>45</td>
+                        <td>88</td>
+                        <td>A</td>
+                        <td>Pass</td>
+                    </tr>
+
+                    <tr>
+                        <td>SGS003</td>
+                        <td>Mohammed Ali</td>
+                        <td>CS201</td>
+                        <td>7</td>
+                        <td>6</td>
+                        <td>20</td>
+                        <td>25</td>
+                        <td>58</td>
+                        <td>C</td>
+                        <td>Pass</td>
+                    </tr>
+
+                    <tr>
+                        <td>SGS004</td>
+                        <td>Fatuma Ahmed</td>
+                        <td>CS301</td>
+                        <td>5</td>
+                        <td>4</td>
+                        <td>12</td>
+                        <td>20</td>
+                        <td>41</td>
+                        <td>F</td>
+                        <td>Fail</td>
+                    </tr>
+
+                    <tr>
+                        <td>SGS005</td>
+                        <td>Abdullahi Omar</td>
+                        <td>CS401</td>
+                        <td>9</td>
+                        <td>9</td>
+                        <td>28</td>
+                        <td>46</td>
+                        <td>92</td>
+                        <td>A+</td>
+                        <td>Pass</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <!-- GRADE SUMMARY -->
+        <section>
+
+            <h2>Grade Distribution</h2>
+
+            <table border="1" cellpadding="10">
+
+                <thead>
+
+                    <tr>
+                        <th>Letter Grade</th>
+                        <th>Score Range</th>
+                        <th>Number of Students</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>A+</td>
+                        <td>90 - 100</td>
+                        <td>15</td>
+                    </tr>
+
+                    <tr>
+                        <td>A</td>
+                        <td>85 - 89</td>
+                        <td>20</td>
+                    </tr>
+
+                    <tr>
+                        <td>A-</td>
+                        <td>80 - 84</td>
+                        <td>25</td>
+                    </tr>
+
+                    <tr>
+                        <td>B+</td>
+                        <td>75 - 79</td>
+                        <td>15</td>
+                    </tr>
+
+                    <tr>
+                        <td>B</td>
+                        <td>70 - 74</td>
+                        <td>10</td>
+                    </tr>
+
+                    <tr>
+                        <td>C</td>
+                        <td>50 - 69</td>
+                        <td>15</td>
+                    </tr>
+
+                    <tr>
+                        <td>F</td>
+                        <td>Below 50</td>
+                        <td>15</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <!-- RECORD MANAGEMENT -->
+        <section>
+
+            <h2>Grade Record Management</h2>
+
+            <ul>
+
+                <li>Review student examination marks.</li>
+
+                <li>Verify total assessment scores.</li>
+
+                <li>Review student letter grades.</li>
+
+                <li>Identify students who have failed.</li>
+
+                <li>Monitor pending grade submissions.</li>
+
+                <li>Correct inaccurate records through authorized procedures.</li>
+
+                <li>Maintain academic record accuracy.</li>
+
+            </ul>
+
+        </section>
+
+        <hr>
+
+        <!-- NAVIGATION -->
+        <section>
+
+            <h2>Quick Navigation</h2>
+
+            <ul>
+
+                <li>
+                    <a href="instructor-dashboard.html">
+                        Instructor Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="enter-grades.html">
+                        Enter Student Grades
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../auth/login.html">
+                        Logout
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 Student Grade Management System.
+            All Rights Reserved.
+        </p>
+
+        <p>Instructor Academic Portal</p>
+
+    </footer>
+
+</body>
+
+</html>
